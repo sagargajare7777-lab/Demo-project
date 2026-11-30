@@ -24,3 +24,5 @@ The notebook creates a small synthetic dataset for demonstration. It is not real
 
 ## Important limitation
 This is a learning demonstration using a small synthetic dataset. It should not be used to make claims about real students. Correlation does not prove causation.
+
+#scipy
